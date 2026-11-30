@@ -31,8 +31,12 @@ P001 尚未学完。从概率统计与贝叶斯推断的通用民用计算示例
 
 ## 协作与安全
 
-网页当前仅展示仓库数据，不含写入后端。远程更新后本地运行 git pull 同步，Vite 在源码变更时热更新。保持公开仓库内容仅限公开书目信息与通用学习笔记；不要提交私人项目材料、敏感信息、原始 PDF 或密钥。不配置公开网站部署。
+网页当前仅展示仓库数据，不含写入后端。远程更新后本地运行 git pull 同步，Vite 在源码变更时热更新。保持公开仓库内容仅限公开书目信息与通用学习笔记；不要提交私人项目材料、敏感信息、原始 PDF 或密钥。在线站点仅展示同样的公开内容。
 
 ## 验证
 
 源码初稿；尚未执行 npm install、生产构建或浏览器测试。请在本地按上述命令验证。
+
+## 在线部署
+
+已配置 `.github/workflows/deploy.yml`，在 main 分支更新时执行数据检查、Vite 构建和 Pages 部署。首次启用需仓库管理员在 Settings → Pages → Source 中选择 GitHub Actions。部署成功后，默认项目站点地址为 https://lambdalaiwx.github.io/research-knowledge-base-radar/ 。如未自动触发，可在 Actions 中手动运行 Deploy Research Atlas。实际部署结果以 Actions 和 Pages 页面为准。
