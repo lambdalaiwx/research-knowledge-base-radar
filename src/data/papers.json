@@ -1,0 +1,74 @@
+[
+  {
+    "id": "P001",
+    "title": "Cognitive Radar: A Way of the Future",
+    "author": "Simon Haykin",
+    "year": 2006,
+    "venue": "IEEE Signal Processing Magazine, 23(1), 30–40",
+    "doi": "10.1109/MSP.2006.1593335",
+    "status": "reading",
+    "tags": [
+      "认知系统",
+      "概率推断",
+      "奠基性文献"
+    ],
+    "summary": "从历史视角理解感知、学习、反馈与信息保留的概念框架。",
+    "models": [
+      "M001",
+      "M002",
+      "M003",
+      "M004",
+      "M005",
+      "M006",
+      "M007"
+    ],
+    "innovations": [
+      "I001",
+      "I002",
+      "I003"
+    ],
+    "milestones": [
+      {
+        "title": "全文宏观逻辑",
+        "status": "done"
+      },
+      {
+        "title": "历史意义与创新思维",
+        "status": "done"
+      },
+      {
+        "title": "软硬件通识",
+        "status": "done"
+      },
+      {
+        "title": "概率统计与贝叶斯推断",
+        "status": "reading"
+      },
+      {
+        "title": "状态空间模型",
+        "status": "pending"
+      },
+      {
+        "title": "马尔可夫模型",
+        "status": "pending"
+      },
+      {
+        "title": "递归贝叶斯估计",
+        "status": "pending"
+      },
+      {
+        "title": "反馈控制与随机决策",
+        "status": "pending"
+      },
+      {
+        "title": "强化学习与动态规划",
+        "status": "pending"
+      },
+      {
+        "title": "实验与全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "从概率统计与贝叶斯推断的通用民用计算示例继续：输入、计算、输出；随后学习状态空间模型。"
+  }
+]

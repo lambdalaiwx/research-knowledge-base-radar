@@ -1,2 +1,38 @@
-# research-knowledge-base-radar
-Personal research paper library, mathematical models and research insights.
+# Research Atlas / 科研论文知识库
+
+V0.1 · React + Vite + JavaScript，组件化、数据与界面分离。六个模块：研究总览、论文知识库、数学模型库、创新方法库、技术路线图、学习进度。
+
+## 本地启动
+
+Node.js 22.12+（或兼容的 Node 20.19+）。
+
+```bash
+npm install
+npm run check
+npm run dev
+```
+
+浏览器打开终端给出的地址。生产构建：`npm run build`；本地预览：`npm run preview`。
+
+## 维护结构
+
+- src/pages：独立功能页面。
+- src/components：可复用界面组件。
+- src/data：论文、模型、创新方法和学习路线 JSON。
+- src/content/papers：每篇论文独立 Markdown，支持 LaTeX 数学公式。
+- src/lib：数据加载与查询。
+- scripts/check-data.mjs：关联 ID、阅读状态和笔记存在性检查。
+
+新增论文使用稳定编号 P002、P003 等；模型和创新条目使用 M、I 前缀。每次学习同步修改笔记、关联 ID、阶段状态与 checkpoint。done 表示已讨论，reading 表示学习中，pending 表示待学习。未学内容不得提前标为完成。
+
+## 当前断点
+
+P001 尚未学完。从概率统计与贝叶斯推断的通用民用计算示例继续。笔记为独立学习归纳，并非完整原文评述。
+
+## 协作与安全
+
+网页当前仅展示仓库数据，不含写入后端。远程更新后本地运行 git pull 同步，Vite 在源码变更时热更新。保持公开仓库内容仅限公开书目信息与通用学习笔记；不要提交私人项目材料、敏感信息、原始 PDF 或密钥。不配置公开网站部署。
+
+## 验证
+
+源码初稿；尚未执行 npm install、生产构建或浏览器测试。请在本地按上述命令验证。
