@@ -161,41 +161,66 @@
     "year": 1948,
     "venue": "Bell System Technical Journal, 27, 379–423, 623–656",
     "doi": "10.1002/j.1538-7305.1948.tb01338.x",
-    "status": "reading",
+    "status": "done",
     "tags": [
       "信息论",
       "通信理论",
-      "奠基性文献"
+      "奠基性文献",
+      "L2/L3 选择性阅读"
     ],
-    "summary": "信息度量、信源与信道的经典数学理论。",
-    "models": [],
-    "innovations": [],
+    "summary": "信息论奠基文献：信息的概率度量、信源统计结构、编码与容量极限、保真度与信息速率的权衡。",
+    "models": [
+      "M001",
+      "M004",
+      "M009",
+      "M011",
+      "M019",
+      "M020",
+      "M021",
+      "M022",
+      "M023",
+      "M024",
+      "M025",
+      "M026",
+      "M027",
+      "M028"
+    ],
+    "innovations": [
+      "I001",
+      "I002",
+      "I003",
+      "I006",
+      "I007",
+      "I008",
+      "I009",
+      "I010"
+    ],
     "milestones": [
       {
-        "title": "引言、通信基本问题与信息量",
-        "status": "reading"
+        "title": "引言与通信模型",
+        "status": "done"
       },
       {
-        "title": "离散信源与统计结构",
-        "status": "pending"
+        "title": "离散信源、信息量及信息熵",
+        "status": "done"
       },
       {
-        "title": "信息熵及性质",
-        "status": "pending"
+        "title": "联合熵、条件熵、互信息与熵率",
+        "status": "done"
       },
       {
-        "title": "离散信道理论",
-        "status": "pending"
+        "title": "信源编码与信道编码定理（概念总结）",
+        "status": "done"
       },
       {
-        "title": "连续信息理论",
-        "status": "pending"
+        "title": "高斯信道容量与率失真（概念总结）",
+        "status": "done"
       },
       {
-        "title": "全文复盘",
-        "status": "pending"
+        "title": "现代语义通信的概念辨析与复盘",
+        "status": "done"
       }
     ],
-    "checkpoint": "开始阅读；采用公开重排版，L2 泛读与核心概念 L3 精读结合。"
+    "checkpoint": "第一轮选择性阅读完成；引言及熵相关概念为重点，编码定理、容量及率失真作概念收束；连续信息理论与证明、附录未系统精读，未复现。"
   }
 ]
