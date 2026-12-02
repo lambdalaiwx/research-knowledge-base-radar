@@ -10,7 +10,8 @@
     "input": "样本、统计假设",
     "output": "分布及参数",
     "paperIds": [
-      "P001"
+      "P001",
+      "P002"
     ],
     "note": "已完成基础概念学习。"
   },
@@ -25,7 +26,8 @@
     "input": "先验、似然、观测",
     "output": "后验分布",
     "paperIds": [
-      "P001"
+      "P001",
+      "P002"
     ],
     "note": "已学习通用设备故障概率案例；推断不等同于未来预测。"
   },
@@ -35,7 +37,8 @@
     "english": "State-space model",
     "status": "done",
     "paperIds": [
-      "P001"
+      "P001",
+      "P002"
     ],
     "note": "已学习室温监测概念；模型本身不是估计算法。",
     "what": "描述动态状态与观测之间的关系。",
@@ -50,7 +53,8 @@
     "english": "Markov model",
     "status": "done",
     "paperIds": [
-      "P001"
+      "P001",
+      "P002"
     ],
     "note": "一阶马尔可夫性是模型假设，并非所有真实过程都满足。",
     "what": "给定充分的当前状态后，未来状态不再额外依赖过去。",
@@ -65,7 +69,8 @@
     "english": "Recursive Bayesian estimation",
     "status": "done",
     "paperIds": [
-      "P001"
+      "P001",
+      "P002"
     ],
     "note": "完成通用概念学习；状态更新不意味着模型参数自动学习。",
     "what": "动态概率估计的预测与更新思想。",
@@ -115,7 +120,8 @@
     "input": "问题结构及模型",
     "output": "子问题价值或最优解",
     "paperIds": [
-      "P001"
+      "P001",
+      "P002"
     ],
     "note": "原文讨论贝尔曼动态规划及维度灾难；未进行算法复现。"
   },
@@ -138,12 +144,135 @@
     "id": "M010",
     "title": "隐马尔可夫模型（语音识别）",
     "english": "Hidden Markov model",
-    "status": "reading",
-    "what": "用不可直接观测的状态及可观测的信号描述时序数据。",
-    "why": "理解语音序列的统计建模。",
+    "status": "done",
+    "what": "具有不可直接观测状态的概率时序模型。",
+    "why": "认识观测数据背后的状态与不确定性。",
     "paperIds": [
       "P002"
     ],
-    "note": "仅开始概念阅读，后续按原文学习。"
+    "note": "原文第259–261页；预测是用途之一，不是定义。",
+    "how": "区分底层状态过程与可观测数据。",
+    "input": "模型假设、观测数据",
+    "output": "对序列的概率描述"
+  },
+  {
+    "id": "M011",
+    "title": "时序建模",
+    "english": "Temporal modeling",
+    "status": "done",
+    "what": "研究有序数据的时间依赖关系的建模思想。",
+    "how": "以时间关系描述趋势、周期、状态变化或相关性。",
+    "why": "区别数值组成相同但顺序不同的过程。",
+    "input": "有序数据",
+    "output": "时序规律的数学描述",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "不是某个特定算法；温度升降示例为教学案例。"
+  },
+  {
+    "id": "M012",
+    "title": "前向与后向计算",
+    "english": "Forward and backward procedures",
+    "status": "done",
+    "what": "经典HMM的概率计算思想。",
+    "how": "分别关注序列前缀和后缀所包含的概率信息。",
+    "why": "理解递归概率计算及已有观测的利用。",
+    "input": "已知概率模型与观测序列",
+    "output": "概率信息",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "原文第262–263页；后向计算不是预测尚未发生的事件；仅概念学习。"
+  },
+  {
+    "id": "M013",
+    "title": "Viterbi算法",
+    "english": "Viterbi algorithm",
+    "status": "done",
+    "what": "经典序列解码方法。",
+    "how": "从整体路径的概率角度理解解码。",
+    "why": "区分逐时刻最可能状态与整条最可能路径。",
+    "input": "给定模型与观测",
+    "output": "概率意义下的最优状态序列",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "原文第263–264页；未独立推导或实现。"
+  },
+  {
+    "id": "M014",
+    "title": "Baum-Welch算法",
+    "english": "Baum-Welch algorithm",
+    "status": "done",
+    "what": "HMM的迭代参数估计方法。",
+    "how": "根据已有观测理解含隐变量的统计学习。",
+    "why": "区分模型参数估计与状态推断。",
+    "input": "观测序列和初始模型",
+    "output": "参数估计",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "原文第264–266页；不保证全局最优，仅概念学习。"
+  },
+  {
+    "id": "M015",
+    "title": "期望最大化算法",
+    "english": "Expectation-maximization",
+    "status": "done",
+    "what": "含潜变量或缺失数据的统计估计方法。",
+    "how": "交替考虑潜变量的不确定性与参数估计目标。",
+    "why": "理解迭代统计优化。",
+    "input": "数据与模型假设",
+    "output": "参数估计",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "与Baum-Welch有关；未独立推导。"
+  },
+  {
+    "id": "M016",
+    "title": "最大似然估计",
+    "english": "Maximum likelihood estimation",
+    "status": "done",
+    "what": "依据观测数据估计模型参数的统计准则。",
+    "how": "比较参数赋予已观测数据的似然。",
+    "why": "明确统计学习的目标。",
+    "input": "观测数据与参数化模型",
+    "output": "参数估计",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "似然不等同于参数的后验概率，也不等同于测试准确率。"
+  },
+  {
+    "id": "M017",
+    "title": "连续概率密度",
+    "english": "Continuous probability density",
+    "status": "done",
+    "what": "描述连续随机变量统计规律的数学工具。",
+    "how": "通过概率密度描述区间概率。",
+    "why": "区分离散概率质量与连续密度。",
+    "input": "连续随机变量",
+    "output": "概率分布描述",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "原文第四节；密度值不是单点概率。"
+  },
+  {
+    "id": "M018",
+    "title": "数值下溢",
+    "english": "Numerical underflow",
+    "status": "done",
+    "what": "有限精度计算中极小数值无法正常表示的现象。",
+    "how": "关注数学实数运算与浮点表示的区别。",
+    "why": "理解理论与计算实现的差异。",
+    "input": "数值运算",
+    "output": "数值表示的局限",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "原文第五节；仅了解概念，未开展工程实现。"
   }
 ]

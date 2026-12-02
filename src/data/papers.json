@@ -85,35 +85,73 @@
     "year": 1989,
     "venue": "Proceedings of the IEEE, 77(2), 257–286",
     "doi": "10.1109/5.18626",
-    "status": "reading",
+    "status": "done",
     "tags": [
       "语音识别",
       "统计信号处理",
-      "经典教程"
+      "经典教程",
+      "L3 选择性精读"
     ],
-    "summary": "以语音识别为民用实例，系统介绍隐马尔可夫模型的理论和基本问题。",
+    "summary": "经典统计信号处理教程：以语音识别为例介绍隐马尔可夫模型、三类基本问题、模型假设、工程实现与实验结果。",
     "models": [
-      "M010"
+      "M001",
+      "M002",
+      "M003",
+      "M004",
+      "M005",
+      "M008",
+      "M010",
+      "M011",
+      "M012",
+      "M013",
+      "M014",
+      "M015",
+      "M016",
+      "M017",
+      "M018"
     ],
-    "innovations": [],
+    "innovations": [
+      "I001",
+      "I002",
+      "I004",
+      "I005",
+      "I006",
+      "I007"
+    ],
     "milestones": [
       {
-        "title": "摘要与研究动机",
-        "status": "reading"
+        "title": "摘要与引言（L2）",
+        "status": "done"
       },
       {
-        "title": "马尔可夫链与隐状态概念",
-        "status": "pending"
+        "title": "离散马尔可夫过程、HMM与时序建模（L3）",
+        "status": "done"
       },
       {
-        "title": "基本问题与语音识别实例",
-        "status": "pending"
+        "title": "评估、解码和参数学习的概念（L3）",
+        "status": "done"
       },
       {
-        "title": "全文复盘",
-        "status": "pending"
+        "title": "模型类型与假设（L2）",
+        "status": "done"
+      },
+      {
+        "title": "工程实现问题（L2）",
+        "status": "done"
+      },
+      {
+        "title": "孤立词、连续词识别实验（L2）",
+        "status": "done"
+      },
+      {
+        "title": "大词汇量语音识别（L1）",
+        "status": "done"
+      },
+      {
+        "title": "模型局限与全文复盘（L2）",
+        "status": "done"
       }
     ],
-    "checkpoint": "从摘要与 Introduction 开始，区分信号模型和原始信号，理解隐状态概念。"
+    "checkpoint": "第一轮选择性精读完成（L3）；全文主要章节已覆盖，核心数学思想已讨论，尚未逐式独立推导或复现实验。"
   }
 ]
