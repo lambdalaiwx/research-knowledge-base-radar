@@ -2,8 +2,11 @@ import papers from '../data/papers.json'
 import models from '../data/models.json'
 import innovations from '../data/innovations.json'
 import paths from '../data/paths.json'
+import aspects from '../data/aspects.json'
 const notes=import.meta.glob('../content/papers/*.md',{eager:true,query:'?raw',import:'default'})
-export {papers,models,innovations,paths}
+export {papers,models,innovations,paths,aspects}
+export const paperAspects=p=>[p.primaryAspect,...p.secondaryAspects]
+export const aspectTitle=id=>aspects.find(a=>a.id===id)?.title||id
 export const labels={done:'已讨论',reading:'学习中',pending:'待学习'}
 export const note=id=>notes['../content/papers/'+id+'.md']||'# 暂无笔记'
 export const matches=(x,q)=>JSON.stringify(x).toLowerCase().includes(q.trim().toLowerCase())

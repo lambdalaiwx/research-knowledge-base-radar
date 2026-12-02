@@ -76,7 +76,12 @@
         "status": "done"
       }
     ],
-    "checkpoint": "第一轮概念精读完成；尚未逐式独立推导、复现实验或验证完整系统。"
+    "checkpoint": "第一轮概念精读完成；尚未逐式独立推导、复现实验或验证完整系统。",
+    "primaryAspect": "theory",
+    "secondaryAspects": [
+      "landscape"
+    ],
+    "aspectReason": "系统级理论框架与前瞻性讨论；涉及领域发展与既有证据，不将其视为系统实验论文。"
   },
   {
     "id": "P002",
@@ -152,7 +157,13 @@
         "status": "done"
       }
     ],
-    "checkpoint": "第一轮选择性精读完成（L3）；全文主要章节已覆盖，核心数学思想已讨论，尚未逐式独立推导或复现实验。"
+    "checkpoint": "第一轮选择性精读完成（L3）；全文主要章节已覆盖，核心数学思想已讨论，尚未逐式独立推导或复现实验。",
+    "primaryAspect": "theory",
+    "secondaryAspects": [
+      "method",
+      "experiment"
+    ],
+    "aspectReason": "以数学教程为主，兼有经典求解算法及语音识别实验应用。"
   },
   {
     "id": "P003",
@@ -221,6 +232,9 @@
         "status": "done"
       }
     ],
-    "checkpoint": "第一轮选择性阅读完成；引言及熵相关概念为重点，编码定理、容量及率失真作概念收束；连续信息理论与证明、附录未系统精读，未复现。"
+    "checkpoint": "第一轮选择性阅读完成；引言及熵相关概念为重点，编码定理、容量及率失真作概念收束；连续信息理论与证明、附录未系统精读，未复现。",
+    "primaryAspect": "theory",
+    "secondaryAspects": [],
+    "aspectReason": "以信息度量和通信数学定理为主；课外语义通信讨论不改变原论文分类。"
   }
 ]

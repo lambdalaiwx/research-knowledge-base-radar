@@ -1,0 +1,26 @@
+[
+  {
+    "id": "theory",
+    "title": "理论基础与数学建模",
+    "english": "Theory & Modeling",
+    "description": "数学模型、理论依据、基本假设与适用边界"
+  },
+  {
+    "id": "landscape",
+    "title": "领域现状与研究综述",
+    "english": "Research Landscape",
+    "description": "历史脉络、研究方向、技术分类与代表性成果"
+  },
+  {
+    "id": "method",
+    "title": "算法方法与学术创新",
+    "english": "Methods & Innovation",
+    "description": "研究方法、学术贡献与论证逻辑"
+  },
+  {
+    "id": "experiment",
+    "title": "实验验证与工程应用",
+    "english": "Experiment & Engineering",
+    "description": "评价指标、实验证据、工程约束与适用范围"
+  }
+]
