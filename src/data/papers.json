@@ -6,13 +6,13 @@
     "year": 2006,
     "venue": "IEEE Signal Processing Magazine, 23(1), 30–40",
     "doi": "10.1109/MSP.2006.1593335",
-    "status": "reading",
+    "status": "done",
     "tags": [
       "认知系统",
       "概率推断",
       "奠基性文献"
     ],
-    "summary": "从历史视角理解感知、学习、反馈与信息保留的概念框架。",
+    "summary": "2006 年提出的认知系统框架：智能处理、反馈与信息保留；结合理论讨论和既有实验证据。",
     "models": [
       "M001",
       "M002",
@@ -20,12 +20,15 @@
       "M004",
       "M005",
       "M006",
-      "M007"
+      "M007",
+      "M008",
+      "M009"
     ],
     "innovations": [
       "I001",
       "I002",
-      "I003"
+      "I003",
+      "I004"
     ],
     "milestones": [
       {
@@ -42,33 +45,75 @@
       },
       {
         "title": "概率统计与贝叶斯推断",
-        "status": "reading"
+        "status": "done"
       },
       {
         "title": "状态空间模型",
-        "status": "pending"
+        "status": "done"
       },
       {
         "title": "马尔可夫模型",
-        "status": "pending"
+        "status": "done"
       },
       {
         "title": "递归贝叶斯估计",
-        "status": "pending"
+        "status": "done"
       },
       {
         "title": "反馈控制与随机决策",
-        "status": "pending"
+        "status": "done"
       },
       {
         "title": "强化学习与动态规划",
-        "status": "pending"
+        "status": "done"
+      },
+      {
+        "title": "信息保留原则",
+        "status": "done"
       },
       {
         "title": "实验与全文复盘",
+        "status": "done"
+      }
+    ],
+    "checkpoint": "第一轮概念精读完成；尚未逐式独立推导、复现实验或验证完整系统。"
+  },
+  {
+    "id": "P002",
+    "title": "A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition",
+    "author": "Lawrence R. Rabiner",
+    "year": 1989,
+    "venue": "Proceedings of the IEEE, 77(2), 257–286",
+    "doi": "10.1109/5.18626",
+    "status": "reading",
+    "tags": [
+      "语音识别",
+      "统计信号处理",
+      "经典教程"
+    ],
+    "summary": "以语音识别为民用实例，系统介绍隐马尔可夫模型的理论和基本问题。",
+    "models": [
+      "M010"
+    ],
+    "innovations": [],
+    "milestones": [
+      {
+        "title": "摘要与研究动机",
+        "status": "reading"
+      },
+      {
+        "title": "马尔可夫链与隐状态概念",
+        "status": "pending"
+      },
+      {
+        "title": "基本问题与语音识别实例",
+        "status": "pending"
+      },
+      {
+        "title": "全文复盘",
         "status": "pending"
       }
     ],
-    "checkpoint": "从概率统计与贝叶斯推断的通用民用计算示例继续：输入、计算、输出；随后学习状态空间模型。"
+    "checkpoint": "从摘要与 Introduction 开始，区分信号模型和原始信号，理解隐状态概念。"
   }
 ]

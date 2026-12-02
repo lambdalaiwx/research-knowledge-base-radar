@@ -3,80 +3,147 @@
     "id": "M001",
     "title": "概率统计建模",
     "english": "Statistical modeling",
-    "status": "reading",
-    "what": "使用随机变量与概率分布描述不确定性。",
-    "how": "依据样本和统计假设描述数据规律。",
-    "why": "对随机现象作数学抽象。",
-    "input": "样本与统计假设",
-    "output": "概率分布及参数",
+    "status": "done",
+    "what": "用随机变量、分布描述不确定性。",
+    "how": "利用样本和统计假设建立规律。",
+    "why": "将随机现象数学化。",
+    "input": "样本、统计假设",
+    "output": "分布及参数",
     "paperIds": [
       "P001"
     ],
-    "note": "已讨论概念，计算示例与推导待学习。"
+    "note": "已完成基础概念学习。"
   },
   {
     "id": "M002",
     "title": "贝叶斯推断",
     "english": "Bayesian inference",
-    "status": "reading",
-    "what": "根据先验与证据更新概率判断。",
-    "how": "先验与似然共同决定后验。",
-    "why": "在不确定条件下更新认知。",
+    "status": "done",
+    "what": "依据证据更新概率。",
+    "how": "结合先验与似然，进行归一化。",
+    "why": "在不确定性下估计未知状态。",
     "input": "先验、似然、观测",
     "output": "后验分布",
     "paperIds": [
       "P001"
     ],
-    "note": "已讨论概念，计算示例与推导待学习。"
+    "note": "已学习通用设备故障概率案例；推断不等同于未来预测。"
   },
   {
     "id": "M003",
     "title": "状态空间模型",
     "english": "State-space model",
-    "status": "pending",
+    "status": "done",
     "paperIds": [
       "P001"
     ],
-    "note": "待学习，暂不预填推导。"
+    "note": "已学习室温监测概念；模型本身不是估计算法。",
+    "what": "描述动态状态与观测之间的关系。",
+    "how": "状态方程与观测方程提供建模框架。",
+    "why": "区分真实状态、测量与扰动。",
+    "input": "状态、动态假设、观测模型",
+    "output": "动态系统的数学描述"
   },
   {
     "id": "M004",
     "title": "马尔可夫模型",
     "english": "Markov model",
-    "status": "pending",
+    "status": "done",
     "paperIds": [
       "P001"
     ],
-    "note": "待学习，暂不预填推导。"
+    "note": "一阶马尔可夫性是模型假设，并非所有真实过程都满足。",
+    "what": "给定充分的当前状态后，未来状态不再额外依赖过去。",
+    "how": "以条件独立假设描述状态转移。",
+    "why": "简化时间依赖关系。",
+    "input": "状态定义、转移规律",
+    "output": "状态条件分布"
   },
   {
     "id": "M005",
     "title": "递归贝叶斯估计",
     "english": "Recursive Bayesian estimation",
-    "status": "pending",
+    "status": "done",
     "paperIds": [
       "P001"
     ],
-    "note": "待学习，暂不预填推导。"
+    "note": "完成通用概念学习；状态更新不意味着模型参数自动学习。",
+    "what": "动态概率估计的预测与更新思想。",
+    "how": "依据动态模型和新观测递归更新认知。",
+    "why": "处理随时间变化的不确定状态。",
+    "input": "上一时刻概率认知、动态模型、观测",
+    "output": "当前后验分布"
   },
   {
     "id": "M006",
     "title": "反馈控制与随机决策",
     "english": "Feedback and stochastic decision",
-    "status": "pending",
+    "status": "done",
     "paperIds": [
       "P001"
     ],
-    "note": "待学习，暂不预填推导。"
+    "note": "以室温控制为通用教学例；反馈不保证性能提高。",
+    "what": "利用输出信息调整系统行为。",
+    "how": "根据反馈按控制规律进行调整。",
+    "why": "实现闭环行为。",
+    "input": "目标、反馈信息",
+    "output": "控制决策"
   },
   {
     "id": "M007",
-    "title": "强化学习与动态规划",
-    "english": "Reinforcement learning and dynamic programming",
-    "status": "pending",
+    "title": "强化学习",
+    "english": "Reinforcement learning",
+    "status": "done",
     "paperIds": [
       "P001"
     ],
-    "note": "待学习，暂不预填推导。"
+    "note": "原文为方向性讨论，不是完整算法实验；与深度学习属于不同分类维度。",
+    "what": "根据经验学习决策策略。",
+    "how": "利用交互或已有经验中的奖励信息进行学习。",
+    "why": "优化长期收益。",
+    "input": "经验、奖励",
+    "output": "策略或价值函数"
+  },
+  {
+    "id": "M008",
+    "title": "动态规划",
+    "english": "Dynamic programming",
+    "status": "done",
+    "what": "分解子问题并复用其结果。",
+    "how": "利用递推关系求解长期决策问题。",
+    "why": "减少重复计算。",
+    "input": "问题结构及模型",
+    "output": "子问题价值或最优解",
+    "paperIds": [
+      "P001"
+    ],
+    "note": "原文讨论贝尔曼动态规划及维度灾难；未进行算法复现。"
+  },
+  {
+    "id": "M009",
+    "title": "信息保留原则",
+    "english": "Information preservation",
+    "status": "done",
+    "what": "避免过早丢弃与任务有关的信息。",
+    "how": "区分软信息与硬判决，关注统计表示中的信息损失。",
+    "why": "保留后续推断需要的知识。",
+    "input": "原始数据或统计表示",
+    "output": "保留任务相关信息的表示",
+    "paperIds": [
+      "P001"
+    ],
+    "note": "不是独立算法，也不等于保存全部历史数据。"
+  },
+  {
+    "id": "M010",
+    "title": "隐马尔可夫模型（语音识别）",
+    "english": "Hidden Markov model",
+    "status": "reading",
+    "what": "用不可直接观测的状态及可观测的信号描述时序数据。",
+    "why": "理解语音序列的统计建模。",
+    "paperIds": [
+      "P002"
+    ],
+    "note": "仅开始概念阅读，后续按原文学习。"
   }
 ]
