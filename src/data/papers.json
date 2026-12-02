@@ -153,5 +153,49 @@
       }
     ],
     "checkpoint": "第一轮选择性精读完成（L3）；全文主要章节已覆盖，核心数学思想已讨论，尚未逐式独立推导或复现实验。"
+  },
+  {
+    "id": "P003",
+    "title": "A Mathematical Theory of Communication",
+    "author": "Claude E. Shannon",
+    "year": 1948,
+    "venue": "Bell System Technical Journal, 27, 379–423, 623–656",
+    "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+    "status": "reading",
+    "tags": [
+      "信息论",
+      "通信理论",
+      "奠基性文献"
+    ],
+    "summary": "信息度量、信源与信道的经典数学理论。",
+    "models": [],
+    "innovations": [],
+    "milestones": [
+      {
+        "title": "引言、通信基本问题与信息量",
+        "status": "reading"
+      },
+      {
+        "title": "离散信源与统计结构",
+        "status": "pending"
+      },
+      {
+        "title": "信息熵及性质",
+        "status": "pending"
+      },
+      {
+        "title": "离散信道理论",
+        "status": "pending"
+      },
+      {
+        "title": "连续信息理论",
+        "status": "pending"
+      },
+      {
+        "title": "全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "开始阅读；采用公开重排版，L2 泛读与核心概念 L3 精读结合。"
   }
 ]
