@@ -1095,7 +1095,7 @@
   {
     "id": "P021",
     "title": "基于Next-MetaFormer的低信噪比多径衰落LPI雷达信号识别方法 / Low Signal-to-noise Ratio Multipath Fading LPI Radar Signal Recognition Based on Next-MetaFormer",
-    "author": "李鹏程、李广森、陈慧龙等",
+    "author": "Li Pengcheng, Li Guangsen, Chen Huilong, Yao Lixiang, Qiao Yating",
     "year": 2025,
     "venue": "现代雷达, 47(7), 56–64",
     "doi": "10.16592/j.cnki.1004-7859.20230830003",
@@ -1103,9 +1103,10 @@
     "tags": [
       "2025",
       "期刊论文",
-      "书目预登记"
+      "原文已收到",
+      "L3 选择性精读"
     ],
-    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "summary": "用户提供的公开文献，已核对原文首页及DOI。暂不记录专用技术实现、实验数值或原创性判断。",
     "models": [],
     "innovations": [
       "I004",
@@ -1113,26 +1114,22 @@
     ],
     "primaryAspect": "method",
     "secondaryAspects": [],
-    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "aspectReason": "依据原文题名与出版类型维持原分类，待正式阅读后进一步核查。",
     "milestones": [
       {
-        "title": "书目信息登记",
+        "title": "书目信息与原文核对",
         "status": "done"
       },
       {
-        "title": "获取原文与阅读计划",
-        "status": "reading"
-      },
-      {
         "title": "通用学术阅读与证据辨析",
-        "status": "pending"
+        "status": "reading"
       },
       {
         "title": "复盘与归档",
         "status": "pending"
       }
     ],
-    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+    "checkpoint": "已收到原文PDF并核对首页与DOI，尚未正式研读；L3 选择性精读。"
   },
   {
     "id": "P022",
@@ -1145,9 +1142,10 @@
     "tags": [
       "2025",
       "期刊论文",
-      "书目预登记"
+      "原文已收到",
+      "L3 选择性精读"
     ],
-    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "summary": "用户提供的公开文献，已核对原文首页及DOI。暂不记录专用技术实现、实验数值或原创性判断。",
     "models": [],
     "innovations": [
       "I004",
@@ -1155,31 +1153,27 @@
     ],
     "primaryAspect": "method",
     "secondaryAspects": [],
-    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "aspectReason": "依据原文题名与出版类型维持原分类，待正式阅读后进一步核查。",
     "milestones": [
       {
-        "title": "书目信息登记",
+        "title": "书目信息与原文核对",
         "status": "done"
       },
       {
-        "title": "获取原文与阅读计划",
-        "status": "reading"
-      },
-      {
         "title": "通用学术阅读与证据辨析",
-        "status": "pending"
+        "status": "reading"
       },
       {
         "title": "复盘与归档",
         "status": "pending"
       }
     ],
-    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+    "checkpoint": "已收到原文PDF并核对首页与DOI，尚未正式研读；L3 选择性精读。"
   },
   {
     "id": "P023",
     "title": "Radar waveform recognition based on a two-stream convolutional network and software defined radio",
-    "author": "Xia Y., Ma Z., Huang Z.",
+    "author": "Yan Xia, Zhiyuan Ma, Zhi Huang",
     "year": 2022,
     "venue": "IET Radar, Sonar & Navigation, 16(5), 837–851",
     "doi": "10.1049/rsn2.12224",
@@ -1187,9 +1181,10 @@
     "tags": [
       "2022",
       "期刊论文",
-      "书目预登记"
+      "原文已收到",
+      "L3 选择性精读"
     ],
-    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "summary": "用户提供的公开文献，已核对原文首页及DOI。暂不记录专用技术实现、实验数值或原创性判断。",
     "models": [],
     "innovations": [
       "I004",
@@ -1197,26 +1192,22 @@
     ],
     "primaryAspect": "method",
     "secondaryAspects": [],
-    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "aspectReason": "依据原文题名与出版类型维持原分类，待正式阅读后进一步核查。",
     "milestones": [
       {
-        "title": "书目信息登记",
+        "title": "书目信息与原文核对",
         "status": "done"
       },
       {
-        "title": "获取原文与阅读计划",
-        "status": "reading"
-      },
-      {
         "title": "通用学术阅读与证据辨析",
-        "status": "pending"
+        "status": "reading"
       },
       {
         "title": "复盘与归档",
         "status": "pending"
       }
     ],
-    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+    "checkpoint": "已收到原文PDF并核对首页与DOI，尚未正式研读；L3 选择性精读。"
   },
   {
     "id": "P024",
@@ -1229,9 +1220,10 @@
     "tags": [
       "2025",
       "期刊论文",
-      "书目预登记"
+      "原文已收到",
+      "L3 选择性精读"
     ],
-    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "summary": "用户提供的公开文献，已核对原文首页及DOI。暂不记录专用技术实现、实验数值或原创性判断。",
     "models": [],
     "innovations": [
       "I004",
@@ -1239,26 +1231,22 @@
     ],
     "primaryAspect": "method",
     "secondaryAspects": [],
-    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "aspectReason": "依据原文题名与出版类型维持原分类，待正式阅读后进一步核查。",
     "milestones": [
       {
-        "title": "书目信息登记",
+        "title": "书目信息与原文核对",
         "status": "done"
       },
       {
-        "title": "获取原文与阅读计划",
-        "status": "reading"
-      },
-      {
         "title": "通用学术阅读与证据辨析",
-        "status": "pending"
+        "status": "reading"
       },
       {
         "title": "复盘与归档",
         "status": "pending"
       }
     ],
-    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+    "checkpoint": "已收到原文PDF并核对首页与DOI，尚未正式研读；L3 选择性精读。"
   },
   {
     "id": "P025",
@@ -1271,9 +1259,10 @@
     "tags": [
       "2024",
       "综述论文",
-      "书目预登记"
+      "原文已收到",
+      "L2 概览阅读"
     ],
-    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "summary": "用户提供的公开文献，已核对原文首页及DOI。暂不记录专用技术实现、实验数值或原创性判断。",
     "models": [],
     "innovations": [
       "I019",
@@ -1281,25 +1270,21 @@
     ],
     "primaryAspect": "landscape",
     "secondaryAspects": [],
-    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "aspectReason": "依据原文题名与出版类型维持原分类，待正式阅读后进一步核查。",
     "milestones": [
       {
-        "title": "书目信息登记",
+        "title": "书目信息与原文核对",
         "status": "done"
       },
       {
-        "title": "获取原文与阅读计划",
-        "status": "reading"
-      },
-      {
         "title": "通用学术阅读与证据辨析",
-        "status": "pending"
+        "status": "reading"
       },
       {
         "title": "复盘与归档",
         "status": "pending"
       }
     ],
-    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+    "checkpoint": "已收到原文PDF并核对首页与DOI，尚未正式研读；L2 概览阅读。"
   }
 ]
