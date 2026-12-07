@@ -244,7 +244,7 @@
     "year": 2024,
     "venue": "IEEE Transactions on Aerospace and Electronic Systems, 60(6)",
     "doi": "10.1109/TAES.2024.3436634",
-    "status": "reading",
+    "status": "done",
     "tags": [
       "IEEE TAES",
       "2024",
@@ -293,9 +293,9 @@
       },
       {
         "title": "七维学术贡献卡片与阅读复盘",
-        "status": "reading"
+        "status": "done"
       }
     ],
-    "checkpoint": "通用概念首轮讲解已完成，学习者勾选 E01–E03 独立教学实践完成；未收到代码、图表或实验结果，尚未独立核验。当前进入全文复盘与理解检测，原论文完整实验未复现。"
+    "checkpoint": "第一轮通用概念选择性阅读与复盘完成。E01–E03 独立教学实践为学习者自报完成，未核验实验产物；数学定义与独立计算仍需巩固。未复现原论文完整实验，不认定完成完整 L4。"
   }
 ]
