@@ -735,5 +735,361 @@
       }
     ],
     "checkpoint": "已收到原文 PDF 并完成书目信息及通用学习计划登记，尚未正式研读。计划 L3。"
+  },
+  {
+    "id": "P014",
+    "title": "IEEE Standard for Radar Definitions",
+    "author": "IEEE Aerospace and Electronic Systems Society, Radar Systems Panel",
+    "year": 2024,
+    "venue": "IEEE Std 686-2024",
+    "doi": "10.1109/IEEESTD.2024.10815038",
+    "status": "reading",
+    "tags": [
+      "2024",
+      "技术标准",
+      "L1 按需查阅"
+    ],
+    "summary": "雷达术语标准，用于书目和术语出处索引；不整理专用技术定义或实现方法。",
+    "models": [],
+    "innovations": [
+      "I023"
+    ],
+    "primaryAspect": "theory",
+    "secondaryAspects": [],
+    "aspectReason": "术语与定义标准，非原创研究论文，按基础参考资料归类。",
+    "milestones": [
+      {
+        "title": "书目信息与版本登记",
+        "status": "done"
+      },
+      {
+        "title": "按需查阅与引用规范",
+        "status": "reading"
+      },
+      {
+        "title": "参考资料使用复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L1 按需查阅。"
+  },
+  {
+    "id": "P015",
+    "title": "Deep Residual Learning for Image Recognition",
+    "author": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun",
+    "year": 2016,
+    "venue": "CVPR 2016",
+    "doi": "10.48550/arXiv.1512.03385",
+    "status": "reading",
+    "tags": [
+      "2016",
+      "原创研究",
+      "L3 选择性精读"
+    ],
+    "summary": "通用图像识别中的深度残差学习原始文献。关注残差表示、网络优化的数学理解及实验证据。",
+    "models": [
+      "M033",
+      "M049",
+      "M052"
+    ],
+    "innovations": [
+      "I004",
+      "I024"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "通用图像分类方法研究，包含数学结构与实验证据。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与研究方法",
+        "status": "pending"
+      },
+      {
+        "title": "实验证据及结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片与复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L3 选择性精读。"
+  },
+  {
+    "id": "P016",
+    "title": "An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "author": "Alexey Dosovitskiy et al.",
+    "year": 2021,
+    "venue": "ICLR 2021",
+    "doi": "10.48550/arXiv.2010.11929",
+    "status": "reading",
+    "tags": [
+      "2021",
+      "原创研究",
+      "L3 选择性精读"
+    ],
+    "summary": "Vision Transformer 原始研究，以通用图像分类为背景理解输入表征、注意力及训练条件。",
+    "models": [
+      "M050",
+      "M051",
+      "M052"
+    ],
+    "innovations": [
+      "I004",
+      "I024"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "通用视觉分类架构与大规模预训练研究，包含数学概念和实验比较。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与研究方法",
+        "status": "pending"
+      },
+      {
+        "title": "实验证据及结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片与复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L3 选择性精读。"
+  },
+  {
+    "id": "P017",
+    "title": "Attention Is All You Need",
+    "author": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin",
+    "year": 2017,
+    "venue": "NeurIPS (NIPS) 2017",
+    "doi": "10.48550/arXiv.1706.03762",
+    "status": "reading",
+    "tags": [
+      "2017",
+      "原创研究",
+      "L3 选择性精读"
+    ],
+    "summary": "Transformer 原始论文，以机器翻译任务为背景学习通用注意力、编码器与解码器和数学表示。",
+    "models": [
+      "M033",
+      "M036",
+      "M050",
+      "M051"
+    ],
+    "innovations": [
+      "I004",
+      "I005"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "通用机器翻译架构的原创方法研究，包含数学描述和实验论证。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与研究方法",
+        "status": "pending"
+      },
+      {
+        "title": "实验证据及结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片与复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L3 选择性精读。"
+  },
+  {
+    "id": "P018",
+    "title": "A ConvNet for the 2020s",
+    "author": "Zhuang Liu, Hanzi Mao, Chao-Yuan Wu, Christoph Feichtenhofer, Trevor Darrell, Saining Xie",
+    "year": 2022,
+    "venue": "CVPR 2022",
+    "doi": "10.48550/arXiv.2201.03545",
+    "status": "reading",
+    "tags": [
+      "2022",
+      "原创研究",
+      "L3 选择性精读"
+    ],
+    "summary": "ConvNeXt 原始论文，讨论通用视觉任务中的现代卷积网络及架构比较。",
+    "models": [
+      "M033",
+      "M049",
+      "M052"
+    ],
+    "innovations": [
+      "I010",
+      "I024"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "通用视觉网络架构研究与实验比较。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与研究方法",
+        "status": "pending"
+      },
+      {
+        "title": "实验证据及结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片与复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L3 选择性精读。"
+  },
+  {
+    "id": "P019",
+    "title": "Review on hardware-in-the-loop simulation of wave energy converters and power take-offs",
+    "author": "José F. Gaspar, Rafael F. Pinheiro, Mário J.G.C. Mendes, Mojtaba Kamarlouei, C. Guedes Soares",
+    "year": 2024,
+    "venue": "Renewable and Sustainable Energy Reviews, 191, 114144",
+    "doi": "10.1016/j.rser.2023.114144",
+    "status": "reading",
+    "tags": [
+      "2024",
+      "综述论文",
+      "L2 概览阅读"
+    ],
+    "summary": "民用波浪能转换装置的HIL方法综述，关注实验术语、方法分类与证据范围。",
+    "models": [
+      "M044",
+      "M048"
+    ],
+    "innovations": [
+      "I016",
+      "I019",
+      "I020",
+      "I025"
+    ],
+    "primaryAspect": "experiment",
+    "secondaryAspects": [
+      "landscape"
+    ],
+    "aspectReason": "以民用波浪能设备实验方法为主要研究对象，同时为综述论文。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与研究方法",
+        "status": "pending"
+      },
+      {
+        "title": "实验证据及结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片与复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L2 概览阅读。"
+  },
+  {
+    "id": "P020",
+    "title": "Power-Hardware-in-the-Loop Simulation for Applied Science, a Review to Highlight Its Merits and Challenges",
+    "author": "Ciro Núñez-Gutiérrez",
+    "year": 2025,
+    "venue": "Inventions, 10, 19",
+    "doi": "10.3390/inventions10010019",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "综述与案例",
+      "L2 概览阅读"
+    ],
+    "summary": "民用微电网功率硬件在环的综述与案例研究，认识实验性质和可复现性。",
+    "models": [
+      "M044",
+      "M048"
+    ],
+    "innovations": [
+      "I016",
+      "I017",
+      "I018",
+      "I025"
+    ],
+    "primaryAspect": "experiment",
+    "secondaryAspects": [
+      "landscape"
+    ],
+    "aspectReason": "民用电力系统功率硬件在环综述与案例，侧重实验方法及证据。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与研究方法",
+        "status": "pending"
+      },
+      {
+        "title": "实验证据及结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片与复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L2 概览阅读。"
   }
 ]
