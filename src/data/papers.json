@@ -352,5 +352,60 @@
       }
     ],
     "checkpoint": "引言与第二章通用问题定义已讲解：生成合理性与真实性、正向和逆问题、物理模型与学习模型、通用信噪比及表征概念。待反馈和独立计算；下一步第三章通用机器学习知识。未复现原论文系统。"
+  },
+  {
+    "id": "P007",
+    "title": "A radar signal sorting algorithm based on intra-pulse multidimensional feature fusion",
+    "author": "Yaqin Zhao et al.",
+    "year": 2025,
+    "venue": "AEÜ – International Journal of Electronics and Communications, 201, 155994",
+    "doi": "10.1016/j.aeue.2025.155994",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "AEÜ",
+      "应用型研究",
+      "L3 选择性阅读"
+    ],
+    "summary": "公开发表的原创研究论文，具有明确电子侦察应用背景。仅记录书目信息、通用数学概念与科研证据认识，未开展原文系统复现或具体技术方案研读。",
+    "models": [
+      "M039",
+      "M040",
+      "M041",
+      "M042"
+    ],
+    "innovations": [
+      "I015",
+      "I016"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "原文为方法型研究，包含数学描述和实验章节；依据首页与章节组织初步分类。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言的通用学术阅读",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与统计知识",
+        "status": "pending"
+      },
+      {
+        "title": "实验论证与证据边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到原文 PDF 并登记书目信息、通用学习条目及阅读计划。尚未开展正式讲解；下一步摘要与引言的通用学术阅读。"
   }
 ]
