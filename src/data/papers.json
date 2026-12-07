@@ -1091,5 +1091,215 @@
       }
     ],
     "checkpoint": "已收到PDF并登记书目及学习计划，尚未正式研读；L2 概览阅读。"
+  },
+  {
+    "id": "P021",
+    "title": "基于Next-MetaFormer的低信噪比多径衰落LPI雷达信号识别方法 / Low Signal-to-noise Ratio Multipath Fading LPI Radar Signal Recognition Based on Next-MetaFormer",
+    "author": "李鹏程、李广森、陈慧龙等",
+    "year": 2025,
+    "venue": "现代雷达, 47(7), 56–64",
+    "doi": "10.16592/j.cnki.1004-7859.20230830003",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "期刊论文",
+      "书目预登记"
+    ],
+    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "models": [],
+    "innovations": [
+      "I004",
+      "I014"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [],
+    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "milestones": [
+      {
+        "title": "书目信息登记",
+        "status": "done"
+      },
+      {
+        "title": "获取原文与阅读计划",
+        "status": "reading"
+      },
+      {
+        "title": "通用学术阅读与证据辨析",
+        "status": "pending"
+      },
+      {
+        "title": "复盘与归档",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+  },
+  {
+    "id": "P022",
+    "title": "Automatic LPI radar waveform recognition of overlapping signals based on vision language model",
+    "author": "Pengkun Yang, Guangyi Li, Hui Tang, Yingjie Zhao, Hua Yan",
+    "year": 2025,
+    "venue": "Scientific Reports, 15, 29757",
+    "doi": "10.1038/s41598-025-15411-z",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "期刊论文",
+      "书目预登记"
+    ],
+    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "models": [],
+    "innovations": [
+      "I004",
+      "I014"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [],
+    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "milestones": [
+      {
+        "title": "书目信息登记",
+        "status": "done"
+      },
+      {
+        "title": "获取原文与阅读计划",
+        "status": "reading"
+      },
+      {
+        "title": "通用学术阅读与证据辨析",
+        "status": "pending"
+      },
+      {
+        "title": "复盘与归档",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+  },
+  {
+    "id": "P023",
+    "title": "Radar waveform recognition based on a two-stream convolutional network and software defined radio",
+    "author": "Xia Y., Ma Z., Huang Z.",
+    "year": 2022,
+    "venue": "IET Radar, Sonar & Navigation, 16(5), 837–851",
+    "doi": "10.1049/rsn2.12224",
+    "status": "reading",
+    "tags": [
+      "2022",
+      "期刊论文",
+      "书目预登记"
+    ],
+    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "models": [],
+    "innovations": [
+      "I004",
+      "I014"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [],
+    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "milestones": [
+      {
+        "title": "书目信息登记",
+        "status": "done"
+      },
+      {
+        "title": "获取原文与阅读计划",
+        "status": "reading"
+      },
+      {
+        "title": "通用学术阅读与证据辨析",
+        "status": "pending"
+      },
+      {
+        "title": "复盘与归档",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+  },
+  {
+    "id": "P024",
+    "title": "Achieving Accurate Modulated Signal Recognition: A Hybrid Neural Network Approach With Data Augmentation",
+    "author": "Qi Zheng, Guangxiao Song, Kaiyin Yu, Fang Zhou, Dongping Zhang, Daying Quan",
+    "year": 2025,
+    "venue": "IET Radar, Sonar & Navigation, 19(1), e70058",
+    "doi": "10.1049/rsn2.70058",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "期刊论文",
+      "书目预登记"
+    ],
+    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "models": [],
+    "innovations": [
+      "I004",
+      "I014"
+    ],
+    "primaryAspect": "method",
+    "secondaryAspects": [],
+    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "milestones": [
+      {
+        "title": "书目信息登记",
+        "status": "done"
+      },
+      {
+        "title": "获取原文与阅读计划",
+        "status": "reading"
+      },
+      {
+        "title": "通用学术阅读与证据辨析",
+        "status": "pending"
+      },
+      {
+        "title": "复盘与归档",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
+  },
+  {
+    "id": "P025",
+    "title": "LPI雷达信号调制识别及参数估计研究进展 / Research progress on LPI radar signal modulation recognition and parameter estimation",
+    "author": "王海英、张群英、成文海、董家铭、刘小军",
+    "year": 2024,
+    "venue": "系统工程与电子技术, 46(6), 1908–1924",
+    "doi": "10.12305/j.issn.1001-506X.2024.06.09",
+    "status": "reading",
+    "tags": [
+      "2024",
+      "综述论文",
+      "书目预登记"
+    ],
+    "summary": "用户指定的公开文献书目记录。尚未收到PDF，暂不记录技术方案、性能数值或原创性判断。",
+    "models": [],
+    "innovations": [
+      "I019",
+      "I020"
+    ],
+    "primaryAspect": "landscape",
+    "secondaryAspects": [],
+    "aspectReason": "依据题名及出版类型作初步文献分类；待原文阅读后确认。",
+    "milestones": [
+      {
+        "title": "书目信息登记",
+        "status": "done"
+      },
+      {
+        "title": "获取原文与阅读计划",
+        "status": "reading"
+      },
+      {
+        "title": "通用学术阅读与证据辨析",
+        "status": "pending"
+      },
+      {
+        "title": "复盘与归档",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "书目预登记，尚未收到原文PDF；未开展正式研读。"
   }
 ]
