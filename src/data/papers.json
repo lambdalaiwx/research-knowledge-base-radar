@@ -511,5 +511,58 @@
       }
     ],
     "checkpoint": "已收到 PDF，书目信息与通用学习主题已登记，尚未正式研读。计划 L2；下一步摘要及第一章的民用通信宏观概览。"
+  },
+  {
+    "id": "P010",
+    "title": "Maritime communications – A review of potential wireless communication technologies",
+    "author": "Pritam Bose, Gulzaib Rafiq, Pål Orten",
+    "year": 2025,
+    "venue": "Ocean Engineering, 341, 122527",
+    "doi": "10.1016/j.oceaneng.2025.122527",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "Ocean Engineering",
+      "技术综述",
+      "海洋通信",
+      "L2 概览阅读"
+    ],
+    "summary": "面向海洋产业的无线通信技术综述，讨论现有和新兴通信方式、民用应用需求与限制。首页标注 Research paper，但内容性质为综述；并非专门信道建模论文。",
+    "models": [
+      "M047",
+      "M044",
+      "M046"
+    ],
+    "innovations": [
+      "I021",
+      "I019",
+      "I020"
+    ],
+    "primaryAspect": "landscape",
+    "secondaryAspects": [],
+    "aspectReason": "摘要明确说明综述现有与新兴无线通信技术，故按实际内容归入领域现状与研究综述，而非依据出版社文章类型标签分类。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与民用通信需求",
+        "status": "reading"
+      },
+      {
+        "title": "无线通信技术宏观概览",
+        "status": "pending"
+      },
+      {
+        "title": "证据来源与结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到 PDF 并完成建档，尚未正式研读；计划 L2。"
   }
 ]
