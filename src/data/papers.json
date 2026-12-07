@@ -313,8 +313,16 @@
       "L3 选择性阅读"
     ],
     "summary": "公开原创研究论文；宏观关注受噪声影响的识别、生成恢复的可靠性以及计算成本。仅记录书目信息、通用学术认识和独立教学知识，不归档军事识别系统的技术实现。",
-    "models": [],
-    "innovations": [],
+    "models": [
+      "M035",
+      "M036",
+      "M037",
+      "M038"
+    ],
+    "innovations": [
+      "I013",
+      "I014"
+    ],
     "primaryAspect": "method",
     "secondaryAspects": [
       "theory",
