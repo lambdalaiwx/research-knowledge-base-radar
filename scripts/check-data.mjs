@@ -1,5 +1,6 @@
 import {readFileSync,existsSync} from 'node:fs'
 import assert from 'node:assert/strict'
+import {paperListHref,paperDetailHref,parsePaperRoute} from '../src/lib/paperRoutes.js'
 const load=f=>JSON.parse(readFileSync(new URL('../src/data/'+f+'.json',import.meta.url),'utf8'))
 const papers=load('papers'),models=load('models'),innovations=load('innovations'),paths=load('paths')
 const aspects=load('aspects'),aspectIds=new Set(aspects.map(a=>a.id))
@@ -9,4 +10,16 @@ for(const group of [papers,models,innovations]){assert.equal(new Set(group.map(x
 for(const p of papers){assert.ok(existsSync(new URL('../src/content/papers/'+p.id+'.md',import.meta.url)));for(const id of p.models)assert.ok(models.some(x=>x.id===id));for(const id of p.innovations)assert.ok(innovations.some(x=>x.id===id));for(const m of p.milestones)assert.ok(['done','reading','pending'].includes(m.status))}
 for(const x of [...models,...innovations])for(const id of x.paperIds)assert.ok(papers.some(p=>p.id===id))
 for(const g of paths)for(const id of g.ids)assert.ok(models.some(m=>m.id===id))
-console.log('Data checks passed')
+// Category navigation and legacy paper links must both resolve correctly.
+const validAspects=[...aspectIds]
+const parts=href=>href.replace(/^#\/?/,'').split('/').filter(Boolean)
+assert.deepEqual(parsePaperRoute(parts(paperListHref()),validAspects),{id:null,aspect:'all',invalid:false})
+for(const aspect of validAspects){
+  assert.deepEqual(parsePaperRoute(parts(paperListHref(aspect)),validAspects),{id:null,aspect,invalid:false})
+  for(const p of papers.filter(p=>p.primaryAspect===aspect||p.secondaryAspects.includes(aspect))){
+    assert.deepEqual(parsePaperRoute(parts(paperDetailHref(p.id,aspect)),validAspects),{id:p.id,aspect,invalid:false})
+  }
+}
+for(const p of papers)assert.deepEqual(parsePaperRoute(parts(paperDetailHref(p.id)),validAspects),{id:p.id,aspect:'all',invalid:false})
+assert.equal(parsePaperRoute(['papers','aspect','invalid'],validAspects).invalid,true)
+console.log('Data and paper navigation checks passed')
