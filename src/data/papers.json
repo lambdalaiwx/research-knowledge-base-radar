@@ -460,5 +460,56 @@
       }
     ],
     "checkpoint": "已收到原文 PDF，完成书目信息、通用学习条目及阅读计划登记；尚未正式讲解。下一步摘要与引言的通用学术阅读。"
+  },
+  {
+    "id": "P009",
+    "title": "Maritime communication networks: A survey on architecture, key technologies, and challenges",
+    "author": "Ziqi Shang, Xian Zhang, Xuehua Li",
+    "year": 2025,
+    "venue": "Computer Communications, 241, 108255",
+    "doi": "10.1016/j.comcom.2025.108255",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "Computer Communications",
+      "综述论文",
+      "海洋通信网络",
+      "L2 概览阅读"
+    ],
+    "summary": "海洋通信网络的综合综述，覆盖应用需求、网络架构、通用技术及挑战。当前登记书目信息及面向民用通信的宏观学习计划；并非专门的海洋信道数学建模论文。",
+    "models": [
+      "M045",
+      "M046"
+    ],
+    "innovations": [
+      "I019",
+      "I020"
+    ],
+    "primaryAspect": "landscape",
+    "secondaryAspects": [],
+    "aspectReason": "原文首页明确标注 Review，主题是海洋通信网络的架构、关键技术与挑战的综合梳理，因此主分类为领域现状与研究综述。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "海洋通信的民用应用与基本需求",
+        "status": "reading"
+      },
+      {
+        "title": "网络架构与通用网络知识概览",
+        "status": "pending"
+      },
+      {
+        "title": "综述证据来源与结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到 PDF，书目信息与通用学习主题已登记，尚未正式研读。计划 L2；下一步摘要及第一章的民用通信宏观概览。"
   }
 ]
