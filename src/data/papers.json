@@ -297,5 +297,52 @@
       }
     ],
     "checkpoint": "第一轮通用概念选择性阅读与复盘完成。E01–E03 独立教学实践为学习者自报完成，未核验实验产物；数学定义与独立计算仍需巩固。未复现原论文完整实验，不认定完成完整 L4。"
+  },
+  {
+    "id": "P006",
+    "title": "Robust LPI Radar Signal Recognition via SNR-Guided Generative Restoration and Active Recurrent Glance-and-Focus",
+    "author": "Yu Cheng et al.",
+    "year": 2026,
+    "venue": "IET Radar, Sonar & Navigation, 20, e70169",
+    "doi": "10.1049/rsn2.70169",
+    "status": "reading",
+    "tags": [
+      "2026",
+      "Open Access",
+      "应用型研究",
+      "L3 选择性阅读"
+    ],
+    "summary": "公开原创研究论文；宏观关注受噪声影响的识别、生成恢复的可靠性以及计算成本。仅记录书目信息、通用学术认识和独立教学知识，不归档军事识别系统的技术实现。",
+    "models": [],
+    "innovations": [],
+    "primaryAspect": "method",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "方法型原创研究，兼有数学问题定义及实验证据；本次分类依据首页与章节组织。",
+    "milestones": [
+      {
+        "title": "书目信息与摘要概览",
+        "status": "done"
+      },
+      {
+        "title": "引言及问题定义的学术组织",
+        "status": "pending"
+      },
+      {
+        "title": "通用数学与机器学习概念",
+        "status": "pending"
+      },
+      {
+        "title": "证据边界与实验阅读",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "首页及摘要概览；下一步阅读引言及问题定义的通用学术组织。尚未完成全文阅读或独立实践。"
   }
 ]
