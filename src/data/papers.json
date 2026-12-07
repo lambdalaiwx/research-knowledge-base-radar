@@ -564,5 +564,62 @@
       }
     ],
     "checkpoint": "已收到 PDF 并完成建档，尚未正式研读；计划 L2。"
+  },
+  {
+    "id": "P011",
+    "title": "海上无线信道测量与建模综述 / A survey of maritime wireless channel measurements and modeling",
+    "author": "杨堃、王丹、秦莉、温程远、潘颖莹、吴朝娜、李新",
+    "year": 2026,
+    "venue": "电波科学学报, 41(4), 625–641",
+    "doi": "10.12265/j.cjors.2026060",
+    "status": "reading",
+    "tags": [
+      "2026",
+      "电波科学学报",
+      "综述论文",
+      "海上无线信道",
+      "L3 选择性精读"
+    ],
+    "summary": "海上无线信道测量、传播现象与建模研究的综合综述。仅登记公开书目信息、民用通信基础概念和一般科研证据阅读计划，不整理特定系统的信道实现、参数或优化路线。",
+    "models": [
+      "M001",
+      "M031",
+      "M048"
+    ],
+    "innovations": [
+      "I006",
+      "I019",
+      "I020",
+      "I022"
+    ],
+    "primaryAspect": "landscape",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "摘要明确说明综述测量、传播机理与建模研究；按综述性质设置主分类，数学理论和实测证据作为辅助分类。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言的民用通信背景",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学模型与概率概念",
+        "status": "pending"
+      },
+      {
+        "title": "测量证据与综述结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到原文 PDF，完成书目信息与通用学习主题登记，尚未正式研读；计划 L3 选择性精读。"
   }
 ]
