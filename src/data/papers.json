@@ -252,8 +252,18 @@
       "L3 选择性阅读"
     ],
     "summary": "公开发表的应用型研究论文。当前仅记录书目信息、通用数学知识及学术论证学习，不归档具体识别系统的实现、训练配置或性能优化方案。",
-    "models": [],
-    "innovations": [],
+    "models": [
+      "M029",
+      "M030",
+      "M031",
+      "M032",
+      "M033",
+      "M034"
+    ],
+    "innovations": [
+      "I011",
+      "I012"
+    ],
     "primaryAspect": "method",
     "secondaryAspects": [
       "theory",
@@ -271,7 +281,7 @@
       },
       {
         "title": "通用数学基础（L3）",
-        "status": "pending"
+        "status": "done"
       },
       {
         "title": "独立民用教学练习：数学与代码",
@@ -279,13 +289,13 @@
       },
       {
         "title": "实验论证与结论边界（L2）",
-        "status": "pending"
+        "status": "done"
       },
       {
         "title": "七维学术贡献卡片与阅读复盘",
-        "status": "pending"
+        "status": "reading"
       }
     ],
-    "checkpoint": "摘要与引言的通用学术论证已讨论；下一步学习通用数学基础。独立民用教学练习尚未执行；原论文完整实验未复现。"
+    "checkpoint": "II–VI 的通用概念与科学论证首轮讲解已提供；等待学习者集中反馈和理解核查。数学独立练习、民用图像分类与统计实践尚未执行，原论文完整实验未复现。"
   }
 ]

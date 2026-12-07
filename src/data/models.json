@@ -428,5 +428,95 @@
     "paperIds": [
       "P003"
     ]
+  },
+  {
+    "id": "M029",
+    "title": "复指数与欧拉公式",
+    "english": "Complex exponential",
+    "status": "done",
+    "what": "用实部和虚部表达复数。",
+    "how": "欧拉公式 e^{jθ}=cosθ+j sinθ；单位复数对应复平面上的旋转。",
+    "why": "理解复数、幅度和相位的统一表示。",
+    "input": "相位角",
+    "output": "复数",
+    "note": "独立数学示例：单位圆；不是原文信号生成模型。",
+    "paperIds": [
+      "P005"
+    ]
+  },
+  {
+    "id": "M030",
+    "title": "时域、频域与时频表达",
+    "english": "Time and frequency representations",
+    "status": "done",
+    "what": "同一对象的不同数学观察视角。",
+    "how": "全局频谱与局部时间相关的频率描述关注不同信息。",
+    "why": "理解声音等民用信号的表示方式。",
+    "input": "独立声音教学案例",
+    "output": "不同视角的数学描述",
+    "note": "概念讨论，未验证具体时频算法。",
+    "paperIds": [
+      "P005"
+    ]
+  },
+  {
+    "id": "M031",
+    "title": "随机噪声的统计属性",
+    "english": "Statistical properties of noise",
+    "status": "done",
+    "what": "用概率分布及功率谱密度描述随机扰动。",
+    "how": "区分高斯分布、白色频谱与加性关系三个不同概念。",
+    "why": "避免将随机变量分布与频域性质混淆。",
+    "input": "一般随机变量或随机过程",
+    "output": "统计性质",
+    "note": "通用概念；未进行原文噪声建模复现。",
+    "paperIds": [
+      "P005"
+    ]
+  },
+  {
+    "id": "M032",
+    "title": "模糊集合与隶属度",
+    "english": "Fuzzy sets and membership",
+    "status": "done",
+    "what": "用 0 至 1 的隶属度描述符合模糊概念的程度。",
+    "how": "模糊逻辑允许类别边界渐变；隶属度不必是概率。",
+    "why": "理解非二值概念的数学表达。",
+    "input": "室内温度等教学数据",
+    "output": "隶属度",
+    "note": "独立教学例；未实现原文 ANFIS 系统。",
+    "paperIds": [
+      "P005"
+    ]
+  },
+  {
+    "id": "M033",
+    "title": "残差学习",
+    "english": "Residual learning",
+    "status": "done",
+    "what": "学习相对恒等映射的残差。",
+    "how": "用 H(x)=F(x)+x 表达一般残差连接。",
+    "why": "理解深层网络的基础结构思想。",
+    "input": "抽象向量 x",
+    "output": "抽象变换 H(x)",
+    "note": "通用网络概念，不是特定识别网络实现。",
+    "paperIds": [
+      "P005"
+    ]
+  },
+  {
+    "id": "M034",
+    "title": "交叉熵损失",
+    "english": "Cross-entropy loss",
+    "status": "done",
+    "what": "衡量目标分布与预测分布的交叉熵。",
+    "how": "L=-sum_i y_i log p_i；独热标签时为正确类别负对数概率。",
+    "why": "理解通用分类中的学习目标及其与信息论的联系。",
+    "input": "水果图片教学预测概率与标签",
+    "output": "损失数值",
+    "note": "独立教学例；未进行论文联合损失实现。",
+    "paperIds": [
+      "P005"
+    ]
   }
 ]
