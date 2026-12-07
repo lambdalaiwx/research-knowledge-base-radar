@@ -621,5 +621,119 @@
       }
     ],
     "checkpoint": "已收到原文 PDF，完成书目信息与通用学习主题登记，尚未正式研读；计划 L3 选择性精读。"
+  },
+  {
+    "id": "P012",
+    "title": "Wireless Channel Models for Maritime Communications",
+    "author": "Jue Wang, Haifeng Zhou, Ye Li, Qiang Sun, Yongpeng Wu, Shi Jin, Tony Q. S. Quek, Chen Xu",
+    "year": 2018,
+    "venue": "IEEE Access, 6, 68070–68088",
+    "doi": "10.1109/ACCESS.2018.2879902",
+    "tags": [
+      "2018",
+      "IEEE Access",
+      "综述论文",
+      "海洋无线通信",
+      "L3 选择性精读"
+    ],
+    "summary": "海上无线通信信道研究综述，概览传播环境、模型与测量文献。本档限于公开书目信息、民用通信宏观认识和通用数学学习。",
+    "models": [
+      "M001",
+      "M048"
+    ],
+    "innovations": [
+      "I003",
+      "I006",
+      "I019",
+      "I020",
+      "I022"
+    ],
+    "primaryAspect": "landscape",
+    "secondaryAspects": [
+      "theory",
+      "experiment"
+    ],
+    "aspectReason": "摘要表明是既有建模与测量研究的综述；数学理论和测量证据为辅助侧重。",
+    "status": "reading",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言的通用学术阅读",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与通信概念",
+        "status": "pending"
+      },
+      {
+        "title": "综述证据与结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到原文 PDF 并完成书目信息及通用学习计划登记，尚未正式研读。计划 L3。"
+  },
+  {
+    "id": "P013",
+    "title": "A review on 5G and beyond wireless communication channel models: Applications and challenges",
+    "author": "Jai Kumar, Akhil Gupta, Sudeep Tanwar, Muhammad Khurram Khan",
+    "year": 2024,
+    "venue": "Physical Communication, 67, 102488",
+    "doi": "10.1016/j.phycom.2024.102488",
+    "tags": [
+      "2024",
+      "Physical Communication",
+      "综述论文",
+      "5G/B5G",
+      "L3 选择性精读"
+    ],
+    "summary": "通用无线通信信道模型的综合综述，介绍模型分类、代际演进、标准化及应用。不是专门针对海洋环境的研究。仅记录通用数学与科研认识。",
+    "models": [
+      "M001",
+      "M048",
+      "M046"
+    ],
+    "innovations": [
+      "I003",
+      "I006",
+      "I019",
+      "I020",
+      "I022"
+    ],
+    "primaryAspect": "landscape",
+    "secondaryAspects": [
+      "theory"
+    ],
+    "aspectReason": "摘要和第1章说明其为通用信道模型综述，包含数学概念与模型分类。",
+    "status": "reading",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言的通用学术阅读",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与通信概念",
+        "status": "pending"
+      },
+      {
+        "title": "综述证据与结论边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到原文 PDF 并完成书目信息及通用学习计划登记，尚未正式研读。计划 L3。"
   }
 ]
