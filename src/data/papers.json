@@ -407,5 +407,58 @@
       }
     ],
     "checkpoint": "已收到原文 PDF 并登记书目信息、通用学习条目及阅读计划。尚未开展正式讲解；下一步摘要与引言的通用学术阅读。"
+  },
+  {
+    "id": "P008",
+    "title": "SDR Implemented Algorithm for Real-Time Intra-Pulse Modulated Radar Signal Analysis",
+    "author": "Van Minh Duong et al.",
+    "year": 2025,
+    "venue": "2025 10th IEEE International Conference on Integrated Circuits, Design, and Verification (ICDV), pp. 115–120",
+    "doi": "10.1109/ICDV66179.2025.11135420",
+    "status": "reading",
+    "tags": [
+      "2025",
+      "IEEE ICDV",
+      "会议论文",
+      "L3 选择性阅读"
+    ],
+    "summary": "已发表的会议论文，具有明确军事电子战应用背景。仅登记书目信息、一般测量与计算概念及学术证据阅读计划；不整理军事识别算法、实验配置、性能比较或实现路线。",
+    "models": [
+      "M043",
+      "M044"
+    ],
+    "innovations": [
+      "I017",
+      "I018"
+    ],
+    "primaryAspect": "experiment",
+    "secondaryAspects": [
+      "method",
+      "theory"
+    ],
+    "aspectReason": "依据摘要和章节安排，原文强调软件仿真与硬件实验验证；同时包含方法与数学描述。分类为阅读组织判断，不代表原创性认定。",
+    "milestones": [
+      {
+        "title": "书目信息与阅读计划",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言的通用学术阅读",
+        "status": "reading"
+      },
+      {
+        "title": "通用数学与计算概念",
+        "status": "pending"
+      },
+      {
+        "title": "实验论证与证据边界",
+        "status": "pending"
+      },
+      {
+        "title": "七维贡献卡片及全文复盘",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "已收到原文 PDF，完成书目信息、通用学习条目及阅读计划登记；尚未正式讲解。下一步摘要与引言的通用学术阅读。"
   }
 ]
