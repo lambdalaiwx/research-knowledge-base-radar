@@ -1286,5 +1286,46 @@
       }
     ],
     "checkpoint": "已收到原文PDF并核对首页与DOI，尚未正式研读；L2 概览阅读。"
+  },
+  {
+    "id": "P026",
+    "title": "RadarML: A Multi-Channel Over-the-Air Dataset of Common Radar Waveforms for ES Evaluation",
+    "author": "Ryan White、Adam Hosford、Matthew A. Ritchie",
+    "year": 2026,
+    "venue": "arXiv:2611.16786（预印本）",
+    "doi": "",
+    "status": "reading",
+    "tags": [
+      "数据集论文",
+      "2026",
+      "L3 精读（计划）"
+    ],
+    "summary": "公开数据集论文；已核对官方仓库书目信息。学习重点为论文组织结构、数据集型学术贡献及通用研究规范。",
+    "models": [],
+    "innovations": [],
+    "primaryAspect": "experiment",
+    "secondaryAspects": [
+      "landscape"
+    ],
+    "aspectReason": "依据论文类型归入实验验证与工程应用，并关联领域文献；正文尚待研读。",
+    "milestones": [
+      {
+        "title": "书目信息核对",
+        "status": "done"
+      },
+      {
+        "title": "摘要与引言",
+        "status": "reading"
+      },
+      {
+        "title": "IMRD 结构与学术论证",
+        "status": "pending"
+      },
+      {
+        "title": "复盘与归档",
+        "status": "pending"
+      }
+    ],
+    "checkpoint": "书目已登记，尚未完成摘要精读或实验。"
   }
 ]
