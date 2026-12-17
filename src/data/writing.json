@@ -1,0 +1,107 @@
+[
+  {
+    "title": "限定新颖性声明",
+    "category": "文献综述",
+    "pattern": "To the best of our knowledge, …",
+    "meaning": "据我们所知，……",
+    "before": "No study has ever used paired recordings.",
+    "after": "To the best of our knowledge, none of the studies we reviewed reported paired recordings of the same event.",
+    "tip": "把范围收至实际审阅的文献，并点明同一事件的配对条件。只有完成检索后才能这样写，限定语不能替代查新。",
+    "location": "引言第 2 段",
+    "excerpt": "As far as the authors of this paper are aware",
+    "id": "W001",
+    "paperIds": [
+      "P026"
+    ]
+  },
+  {
+    "title": "保留少量例外",
+    "category": "文献综述",
+    "pattern": "Very few studies …",
+    "meaning": "极少有研究……",
+    "before": "No studies use measured data.",
+    "after": "Very few studies in our review used experimental recordings.",
+    "tip": "少量与零项是不同主张。若有统计，优先报告分子、分母和纳入标准。没有依据时不要断言比例。",
+    "location": "引言第 2 段",
+    "excerpt": "very few",
+    "id": "W002",
+    "paperIds": [
+      "P026"
+    ]
+  },
+  {
+    "title": "从研究背景转向具体缺口",
+    "category": "引言",
+    "pattern": "However, differences in … make it difficult to …",
+    "meaning": "然而，……方面的差异使……难以进行。",
+    "before": "Existing studies have many limitations.",
+    "after": "However, differences in label definitions make it difficult to compare reported accuracies across studies.",
+    "tip": "给出妨碍比较的具体差异和受影响的结论。背景只解释重要性，缺口还要有文献证据。",
+    "location": "引言第 1–2 段",
+    "excerpt": "However",
+    "id": "W003",
+    "paperIds": [
+      "P026"
+    ]
+  },
+  {
+    "title": "说明工作如何回应缺口",
+    "category": "引言",
+    "pattern": "To address this gap, we present …",
+    "meaning": "为弥补这一缺口，我们提出或提供……",
+    "before": "We solve all problems of data comparability.",
+    "after": "To address this gap, we present a dataset with shared label definitions and event identifiers.",
+    "tip": "让贡献直接回应前文的一项缺口。公开数据可减少定义差异，不能保证所有评估流程一致。",
+    "location": "引言第 3 段 · 句式预览",
+    "excerpt": "To address this gap in available data",
+    "id": "W004",
+    "paperIds": [
+      "P026"
+    ]
+  },
+  {
+    "title": "区分研究目标和实验证据",
+    "category": "摘要与贡献",
+    "pattern": "The aim of … is to …",
+    "meaning": "……的目的是……",
+    "before": "Our dataset guarantees fair comparisons.",
+    "after": "The aim of this dataset is to support comparisons under a common evaluation protocol.",
+    "tip": "用 aim 或 support 说明用途。要声称效果已经实现，需要相应的实验或使用证据。",
+    "location": "引言第 4 段 · 句式预览",
+    "excerpt": "The aim of",
+    "id": "W005",
+    "paperIds": [
+      "P026"
+    ]
+  },
+  {
+    "title": "写清记录数和事件数",
+    "category": "方法与结果",
+    "pattern": "We recorded … events using …",
+    "meaning": "我们使用……记录了……个事件。",
+    "before": "We obtained 3,000 independent samples.",
+    "after": "We recorded 1,000 utterances with three microphones, yielding 3,000 recordings paired by utterance.",
+    "tip": "分别报告事件、通道和记录。独立性要另外论证。此处数字来自语音课堂例题。",
+    "location": "配对观测课堂示例",
+    "excerpt": "",
+    "id": "W006",
+    "paperIds": [
+      "P026"
+    ]
+  },
+  {
+    "title": "限定结论的适用范围",
+    "category": "方法与结果",
+    "pattern": "Under the conditions tested, …",
+    "meaning": "在本次测试条件下，……",
+    "before": "Model A generalizes to all environments.",
+    "after": "Under the conditions tested, model A achieved higher accuracy than model B on held-out speakers.",
+    "tip": "点明比较对象、指标和未见对象。该句演示写法，只有在相同协议下获得对应证据时才能使用。",
+    "location": "泛化与公平比较课堂示例",
+    "excerpt": "",
+    "id": "W007",
+    "paperIds": [
+      "P026"
+    ]
+  }
+]

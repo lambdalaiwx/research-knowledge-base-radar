@@ -1297,35 +1297,73 @@
     "status": "reading",
     "tags": [
       "数据集论文",
-      "2026",
-      "L3 精读（计划）"
+      "L3 精读",
+      "配对观测",
+      "分布偏移",
+      "研究缺口"
     ],
-    "summary": "公开数据集论文；已核对官方仓库书目信息。学习重点为论文组织结构、数据集型学术贡献及通用研究规范。",
-    "models": [],
-    "innovations": [],
+    "summary": "从空口实测与多通道配对出发，辨析数据代表性、实验可比性与新颖性声明的证据边界。",
+    "models": [
+      "M001",
+      "M031",
+      "M040",
+      "M053",
+      "M054",
+      "M055",
+      "M056",
+      "M057"
+    ],
+    "innovations": [
+      "I006",
+      "I012",
+      "I014",
+      "I016",
+      "I026",
+      "I027",
+      "I028",
+      "I029",
+      "I030",
+      "I031"
+    ],
     "primaryAspect": "experiment",
     "secondaryAspects": [
       "landscape"
     ],
-    "aspectReason": "依据论文类型归入实验验证与工程应用，并关联领域文献；正文尚待研读。",
+    "aspectReason": "核心贡献是公开实测数据和配套资源。引言从既有工作的可比性、实测证据与配对观测三个方面提出缺口。",
     "milestones": [
       {
         "title": "书目信息核对",
         "status": "done"
       },
       {
-        "title": "摘要与引言",
-        "status": "reading"
+        "title": "摘要与通用概念",
+        "status": "done"
       },
       {
-        "title": "IMRD 结构与学术论证",
+        "title": "引言第 1–2 段 · 动机与三项缺口",
+        "status": "done"
+      },
+      {
+        "title": "引言第 3–4 段 · 贡献和目标",
         "status": "pending"
       },
       {
-        "title": "复盘与归档",
+        "title": "第 II 节 · 数据集说明",
+        "status": "pending"
+      },
+      {
+        "title": "第 III 节 · 硬件描述",
+        "status": "pending"
+      },
+      {
+        "title": "第 IV–V 节 · 开放资源与结论",
+        "status": "pending"
+      },
+      {
+        "title": "学术贡献复盘与归档",
         "status": "pending"
       }
     ],
-    "checkpoint": "书目已登记，尚未完成摘要精读或实验。"
+    "checkpoint": "摘要与引言第 1–2 段已讨论。下一步读引言第 3–4 段，区分已经提供的资源与预期研究价值。"
   }
 ]
